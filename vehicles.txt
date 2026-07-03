@@ -1,0 +1,50 @@
+CAR,C001,MH12-AA-1001,Maruti Alto,SMALL_CAR,Pune,800,false,false,4,,true,true,true
+CAR,C002,MH12-BB-2002,Hyundai i20,HATCHBACK,Pune,1100,true,true,5,,true,true,true
+CAR,C003,MH12-CC-3003,Honda City,SEDAN,Pune,1500,true,true,5,,true,true,true
+CAR,C004,MH12-DD-4004,Toyota Camry,LUXURY_SEDAN,Pune,2800,true,true,5,Sunroof-Leather Seats,true,true,true
+CAR,C005,MH12-EE-5005,Mahindra Thar,SUV,Pune,2200,true,true,4,4WD,true,true,true
+CAR,C006,MH12-FF-6006,BMW X5,LUXURY_SUV,Pune,5500,true,true,5,Panoramic Sunroof-HUD,false,true,true
+CAR,C007,MH12-GG-7007,Maruti Swift,HATCHBACK,Pune,950,true,true,5,,true,true,true
+CAR,C008,MH12-HH-8008,Ford Mustang,CONVERTIBLE,Pune,4500,true,true,4,V8 Engine-Convertible,false,true,false
+CAR,C009,MH01-AA-1009,Tata Nexon,SUV,Mumbai,1800,true,true,5,Sunroof,true,true,true
+CAR,C010,MH01-BB-2010,Honda Jazz,HATCHBACK,Mumbai,1050,true,true,5,,true,true,true
+CAR,C011,MH01-CC-3011,Skoda Octavia,SEDAN,Mumbai,1700,true,true,5,Heated Seats,true,true,true
+CAR,C012,MH01-DD-4012,Mercedes E-Class,LUXURY_SEDAN,Mumbai,4200,true,true,5,Massage Seats-MBUX,true,true,true
+CAR,C013,MH01-EE-5013,Toyota Fortuner,LUXURY_SUV,Mumbai,3200,true,true,7,7-Seater-ADAS,true,true,true
+CAR,C014,MH01-FF-6014,Maruti WagonR,SMALL_CAR,Mumbai,750,false,false,5,,true,true,true
+CAR,C015,MH01-GG-7015,Kia Seltos,SUV,Mumbai,2000,true,true,5,Bose Audio,false,true,true
+CAR,C016,MH01-HH-8016,Audi A6,LUXURY_SEDAN,Mumbai,5000,true,true,5,Virtual Cockpit-Quattro,true,true,true
+CAR,C017,RJ14-AA-1017,Maruti Dzire,SEDAN,Jaipur,1200,true,true,5,,true,true,true
+CAR,C018,RJ14-BB-2018,Renault Triber,SMALL_CAR,Jaipur,900,true,true,7,7-Seater,true,true,true
+CAR,C019,RJ14-CC-3019,Hyundai Creta,SUV,Jaipur,1900,true,true,5,Ventilated Seats,true,true,true
+CAR,C020,RJ14-DD-4020,Jaguar XF,LUXURY_SEDAN,Jaipur,4800,true,true,5,Meridian Audio-Pano Roof,false,true,true
+CAR,C021,RJ14-EE-5021,Mahindra XUV700,LUXURY_SUV,Jaipur,3500,true,true,7,ADAS Level 2-Sunroof,true,true,true
+CAR,C022,RJ14-FF-6022,Datsun Redi-Go,SMALL_CAR,Jaipur,700,false,false,5,,true,true,true
+CAR,C023,RJ14-GG-7023,VW Virtus,SEDAN,Jaipur,1600,true,true,5,Sunroof,false,true,true
+CAR,C024,DL01-AA-1024,Tata Tiago,HATCHBACK,Delhi,850,true,true,5,,true,true,true
+CAR,C025,DL01-BB-2025,Honda Amaze,SEDAN,Delhi,1300,true,true,5,,true,true,true
+CAR,C026,DL01-CC-3026,Porsche Cayenne,LUXURY_SUV,Delhi,7000,true,true,5,Full Leather-PASM-BOSE,true,true,true
+CAR,C027,DL01-DD-4027,MG Hector,SUV,Delhi,2100,true,true,5,iSmart Infotainment,true,true,true
+CAR,C028,DL01-EE-5028,Rolls Royce Ghost,LUXURY_SEDAN,Delhi,18000,true,true,4,Starlight Headliner-Bar,false,true,true
+CAR,C029,DL01-FF-6029,Maruti Celerio,SMALL_CAR,Delhi,780,false,false,4,,true,true,true
+CAR,C030,DL01-GG-7030,Hyundai Verna,SEDAN,Delhi,1450,true,true,5,Ventilated Seats,false,true,true
+BIKE,B001,MH12-BA-0001,Royal Enfield,CRUISER,350,Pune,700,true,true,true
+BIKE,B002,MH12-BA-0002,Honda Activa,SCOOTER,110,Pune,300,true,true,true
+BIKE,B003,MH01-BA-0003,KTM Duke 390,SPORTS,390,Mumbai,900,true,true,true
+BIKE,B004,MH01-BA-0004,Bajaj Pulsar,STANDARD,150,Mumbai,400,false,true,true
+BIKE,B005,RJ14-BA-0005,Yamaha R15,SPORTS,155,Jaipur,800,true,true,true
+BIKE,B006,RJ14-BA-0006,TVS Jupiter,SCOOTER,125,Jaipur,280,true,true,true
+BIKE,B007,DL01-BA-0007,Kawasaki Z900,SPORTS,900,Delhi,1500,true,true,true
+BIKE,B008,DL01-BA-0008,Honda CB350,CRUISER,350,Delhi,650,false,true,true
+BIKE,B009,MH12-BA-0009,Jawa 42,CRUISER,293,Pune,600,true,true,true
+BIKE,B010,MH01-BA-0010,Ather 450X,SCOOTER,0,Mumbai,350,true,true,true
+TRUCK,T001,MH12-TA-0001,Tata Ace,MINI_TRUCK,1.0,Goods,Pune,1500,true,true,true,true
+TRUCK,T002,MH12-TA-0002,Mahindra Bolero,MINI_TRUCK,1.5,Furniture,Pune,1800,true,true,true,true
+TRUCK,T003,MH01-TA-0003,Tata LPT 1109,MEDIUM_TRUCK,5.0,General,Mumbai,3000,true,true,true,true
+TRUCK,T004,MH01-TA-0004,Eicher Pro 3015,MEDIUM_TRUCK,7.5,Perishables,Mumbai,3500,false,true,true,true
+TRUCK,T005,RJ14-TA-0005,Ashok Leyland,HEAVY_TRUCK,16.0,Cement,Jaipur,5500,true,true,true,true
+TRUCK,T006,RJ14-TA-0006,TATA Prima,HEAVY_TRUCK,25.0,Steel,Jaipur,7000,true,true,true,true
+TRUCK,T007,DL01-TA-0007,Volvo FH16,TRAILER,40.0,Machinery,Delhi,9500,true,true,true,true
+TRUCK,T008,DL01-TA-0008,Scania R-Series,TRAILER,45.0,Containers,Delhi,11000,false,true,true,false
+TRUCK,T009,MH12-TA-0009,Tata Ultra 814,MEDIUM_TRUCK,4.0,Electronics,Pune,2800,true,true,true,true
+TRUCK,T010,MH01-TA-0010,Force Traveller,MINI_TRUCK,1.2,Garments,Mumbai,1600,true,true,true,true
